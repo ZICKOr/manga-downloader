@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "takenAt": "2026-12-05T00:10:39.992Z",
+  "repo": {
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0
+  },
+  "docker": {
+    "image": "elboletaire/manga-downloader",
+    "pulls": 58125
+  },
+  "releases": [
+    {
+      "tag": "v25.5.0-pdf",
+      "publishedAt": "2026-11-28T18:00:27Z",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "manga-downloader-gui-v25.5.0-pdf-windows-amd64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "manga-downloader-gui.exe",
+          "downloads": 1
+        },
+        {
+          "name": "manga-downloader.exe",
+          "downloads": 1
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "downloads": 1
+        }
+      ]
+    }
+  ]
+}
