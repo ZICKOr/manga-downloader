@@ -5,7 +5,7 @@
 <rect x="0.5" y="0.5" width="799" height="299" rx="12" fill="#fcfcfb" stroke="#dcdedf"/>
 <g font-family='"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#52514e" style="font-variant-numeric:tabular-nums">
 <text x="24" y="32" fill="#0b0b0b" font-size="16" font-weight="600">Downloads per day</text>
-<text x="24.0" y="50.0" fill="#6f6e69" font-size="12">Estimated, spread over each release&apos;s live window (measured needs 14 days, have 3 days)</text>
+<text x="24.0" y="50.0" fill="#6f6e69" font-size="12">Estimated, spread over each release&apos;s live window (measured needs 14 days, have 4 days)</text>
 <circle cx="565.2" cy="28.0" r="4" fill="#2a6ddc"/>
 <text x="575.2" y="32.0" fill="#52514e" font-size="12">Desktop app</text>
 <circle cx="676.4" cy="28.0" r="4" fill="#e5642e"/>
@@ -17,11 +17,11 @@
 <line x1="60.0" x2="776.0" y1="112.0" y2="112.0" stroke="#e8eaeb"/>
 <text x="50.0" y="116.0" fill="#6f6e69" text-anchor="end">1</text>
 <text x="60.0" y="272.0" fill="#6f6e69">Nov 28</text>
-<text x="264.6" y="272.0" fill="#6f6e69" text-anchor="middle">Nov 30</text>
-<text x="469.1" y="272.0" fill="#6f6e69" text-anchor="middle">Dec 2</text>
-<text x="571.4" y="272.0" fill="#6f6e69" text-anchor="middle">Dec 3</text>
-<text x="776.0" y="272.0" fill="#6f6e69" text-anchor="end">Dec 5</text>
-<g class="gs-wipe"><path d="M60.0 247.2L162.3 232.6L673.7 232.6L776.0 233.1L776.0 252.0L673.7 252.0L162.3 252.0L60.0 252.0Z" fill="#2a6ddc" fill-opacity="0.18"/><path d="M60.0 247.2L162.3 232.6L673.7 232.6L776.0 233.1" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 242.3L162.3 213.3L673.7 213.3L776.0 214.1L776.0 233.1L673.7 232.6L162.3 232.6L60.0 247.2Z" fill="#e5642e" fill-opacity="0.18"/><path d="M60.0 242.3L162.3 213.3L673.7 213.3L776.0 214.1" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 232.7L162.3 174.5L673.7 174.5L776.0 176.3L776.0 214.1L673.7 213.3L162.3 213.3L60.0 242.3Z" fill="#0d9683" fill-opacity="0.18"/><path d="M60.0 232.7L162.3 174.5L673.7 174.5L776.0 176.3" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
-<g class="gs-fade" style="animation-delay:1600ms"><line x1="60.0" x2="60.0" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="66.0" y="100.0" fill="#52514e">posted on r/mangapiracy</text><line x1="60.0" x2="60.0" y1="82.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="66.0" y="86.0" fill="#52514e">posted on r/coolgithubprojects</text><line x1="264.6" x2="264.6" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line><text x="270.6" y="100.0" fill="#52514e">posted on r/BestGithubRepos</text></g>
+<text x="239.0" y="272.0" fill="#6f6e69" text-anchor="middle">Nov 30</text>
+<text x="418.0" y="272.0" fill="#6f6e69" text-anchor="middle">Dec 2</text>
+<text x="597.0" y="272.0" fill="#6f6e69" text-anchor="middle">Dec 4</text>
+<text x="776.0" y="272.0" fill="#6f6e69" text-anchor="end">Dec 6</text>
+<g class="gs-wipe"><path d="M60.0 247.7L149.5 234.8L686.5 234.8L776.0 236.6L776.0 252.0L686.5 252.0L149.5 252.0L60.0 252.0Z" fill="#2a6ddc" fill-opacity="0.18"/><path d="M60.0 247.7L149.5 234.8L686.5 234.8L776.0 236.6" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 243.4L149.5 217.6L686.5 217.6L776.0 221.2L776.0 236.6L686.5 234.8L149.5 234.8L60.0 247.7Z" fill="#e5642e" fill-opacity="0.18"/><path d="M60.0 243.4L149.5 217.6L686.5 217.6L776.0 221.2" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 234.8L149.5 183.2L686.5 183.2L776.0 190.4L776.0 221.2L686.5 217.6L149.5 217.6L60.0 243.4Z" fill="#0d9683" fill-opacity="0.18"/><path d="M60.0 234.8L149.5 183.2L686.5 183.2L776.0 190.4" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g class="gs-fade" style="animation-delay:1600ms"><line x1="60.0" x2="60.0" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="66.0" y="100.0" fill="#52514e">posted on r/mangapiracy</text><line x1="60.0" x2="60.0" y1="82.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="66.0" y="86.0" fill="#52514e">posted on r/coolgithubprojects</text><line x1="239.0" x2="239.0" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line><text x="245.0" y="100.0" fill="#52514e">posted on r/BestGithubRepos</text></g>
 </g>
 </svg>
